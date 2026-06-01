@@ -1,0 +1,110 @@
+/* Editorial Timeline Design Tokens */
+
+:root {
+  /* Colors */
+  --paper: #F7F7EE;
+  --ink: #111111;
+  --accent: #D14836;
+  --border-subtle: #E5E5E5;
+  --shadow-editorial: 0 2px 12px rgba(0, 0, 0, 0.06);
+
+  /* Typography Scale */
+  --type-h1-size: 72px;
+  --type-h1-line: 80px;
+  --type-h1-tracking: -0.02em;
+  
+  --type-h2-size: 36px;
+  --type-h2-line: 44px;
+  
+  --type-body-size: 18px;
+  --type-body-line: 28px;
+  
+  --type-caption-size: 14px;
+  --type-caption-line: 20px;
+
+  /* Font Families */
+  --font-display: 'Notable', 'Playfair Display', Georgia, serif;
+  --font-text: 'Inter', 'Helvetica Neue', sans-serif;
+
+  /* Spacing Scale (8pt grid) */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-72: 72px;
+
+  /* Layout Grid */
+  --grid-columns: 12;
+  --grid-gutter: 24px;
+  --grid-margin: 120px;
+  --baseline: 8px;
+
+  /* Component Tokens */
+  --figure-radius: 4px;
+  --figure-border: 1px solid var(--border-subtle);
+  --figure-max-width: 960px;
+}
+
+/* Editorial Typography Styles */
+.editorial-h1 {
+  font-family: var(--font-display);
+  font-size: var(--type-h1-size);
+  line-height: var(--type-h1-line);
+  letter-spacing: var(--type-h1-tracking);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.editorial-h2 {
+  font-family: var(--font-display);
+  font-size: var(--type-h2-size);
+  line-height: var(--type-h2-line);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.editorial-body {
+  font-family: var(--font-text);
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line);
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.editorial-caption {
+  font-family: var(--font-text);
+  font-size: var(--type-caption-size);
+  line-height: var(--type-caption-line);
+  font-weight: 400;
+  color: var(--ink);
+  opacity: 0.7;
+}
+
+/* Grid Container */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--grid-gutter);
+  padding-left: var(--grid-margin);
+  padding-right: var(--grid-margin);
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Figure Paper Style */
+.editorial-figure {
+  border: var(--figure-border);
+  border-radius: var(--figure-radius);
+  box-shadow: var(--shadow-editorial);
+  overflow: hidden;
+  background: var(--paper);
+  max-width: var(--figure-max-width);
+}
+
+/* Section Spacing */
+section + section {
+  margin-top: var(--space-48);
+}
